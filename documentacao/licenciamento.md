@@ -1,0 +1,2 @@
+# Proposta de licenciamento
+Recomenda-se MIT para código original e CC BY 4.0 para materiais didáticos originais, se os titulares autorizarem. Não aplicar a logotipos, materiais de terceiros, documentos administrativos ou dados pessoais. Até a aprovação, não há licença aberta concedida pelo pacote; não adicionar LICENSE definitivo nem abrir o repositório. Registrar autoria, fontes, créditos e termos de uso.

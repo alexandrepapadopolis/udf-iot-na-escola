@@ -1,0 +1,33 @@
+# Credenciais e configuracoes locais
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/config.local.h
+**/credentials.json
+*.pem
+*.key
+# Compilacao e IDE
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+# Sistema e arquivos temporarios
+Thumbs.db
+.DS_Store
+~$*
+*.tmp
+# Documentos e evidencias privadas
+/privado/
+/academico/
+/relatorio-final/
+**/E11-*.docx
+**/E11-*.pdf
+**/TCE-*.pdf
+**/TCE-*.docx
+**/lista-presenca-preenchida*
+**/evidencias-privadas/
+# Arquivos de distribuicao locais
+*.zip

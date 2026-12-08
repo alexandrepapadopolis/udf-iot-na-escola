@@ -1,0 +1,13 @@
+﻿ID;Produto;Situação
+D00;Documento de visão;Revisão 0.3
+E01;Plano pedagógico;Revisão 0.2
+E02;Apostila;Pendente
+E03;Guia prático;Especificação preliminar
+E04;Simulação e testes;Pendente
+E05;ThingSpeak;Planejado
+E06;Apresentação;Pendente
+E07;Vídeo;Pendente
+E08;Manual e instrumentos;Pendente
+E09;Repositório GitHub;"Estrutura local preparada; publicação pendente"
+E10;GitHub Pages;"Estrutura inicial; publicação pendente"
+E11;Relatório final;"Em desenvolvimento; privado"
