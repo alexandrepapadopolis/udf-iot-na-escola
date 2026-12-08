@@ -1,7 +1,7 @@
-# Verificação do E10 – v1.0
-- 34 caminhos locais distintos conferidos: todos apontam para arquivos existentes em docs. Âncoras internas conferidas.
-- Cinco kits ZIP íntegros, sem secrets.h. Código e JSON correspondem à implementação canônica.
-- Programação total de 360 minutos conferida.
-- Dois links externos de referência: Wokwi e ThingSpeak; nenhum projeto ou canal real presumido.
-- Navegação e reprodução no navegador: pendentes (abertura bloqueada no ambiente de verificação).
-- Publicação no GitHub Pages, testes de integração e validação dos experimentos: pendentes.
+# Verificação do E10 – v1.1
+
+- Publicação v1.0 confirmada por captura de implantação e portal de 08/12/2026.
+- Atualização v1.1 inclui cinco URLs Wokwi fornecidas pelo autor.
+- Os links locais e âncoras foram conferidos no pacote atualizado.
+- A implantação da v1.1 e a navegação de todos os links externos e downloads ainda devem ser conferidas após atualização.
+- Não publicar credenciais ou capturas acadêmicas.

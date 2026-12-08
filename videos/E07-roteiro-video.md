@@ -11,4 +11,4 @@ Inserir no bloco de 35 minutos de fundamentos. Usar diagramas do projeto e image
 | 5:45–7:15 | ThingSpeak guarda medidas em um campo e as mostra num gráfico. Exiba somente captura real validada ou exemplo claramente rotulado. |
 | 7:15–8:00 | Recapitule: sensor, decisão, atuador, rede e nuvem. Pergunte como isso poderia ajudar na escola. |
 
-Status: roteiro produzido; gravação, edição e vídeo final pendentes.
+Status: vídeo final v1.0 produzido (MP4, oito minutos, narração sintetizada e legendas incorporadas).

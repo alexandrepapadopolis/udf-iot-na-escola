@@ -1,14 +1,14 @@
 # Linha de base – IoT na Escola
-Versão 0.4 de trabalho | 08/12/2026
+Versão 0.5 de trabalho | 08/12/2026
 
 ## Recursos e restrições
 - Cinco ESP32 Dev Module; no Wokwi, `wokwi-esp32-devkit-v1`. Conferir pinagem e variante física antes da montagem.
 - 36 HC-SR04; no Wokwi, `wokwi-hc-sr04`. Alimentação 5 V, terra comum, adequação do ECHO a 3,3 V (divisor definido no E03: 2,2 kΩ em série e 3,3 kΩ para GND, 1%; conferir níveis e tolerâncias).
 - Um buzzer passivo (`wokwi-buzzer`); PWM em GPIO25, piezo de 3,3 V de baixa corrente com resistor série 330 Ω; se incompatível, validar driver ou usar simulação. Rodízio ou demonstração.
 - LEDs comuns, resistores de 330 Ω, jumpers, protoboards, cabos USB; disponibilidade física a conferir antes da oficina.
-- Arduino IDE, framework Arduino, C/C++; GPIO23 LED, GPIO18 TRIG, GPIO19 ECHO, GPIO25 buzzer. Wokwi Community no navegador, Wi-Fi Wokwi-GUEST, gateway público de saída. Não depender de servidor acessível por conexão de entrada.
+- Arduino IDE, framework Arduino, C/C++; GPIO23 LED, GPIO18 TRIG, GPIO19 ECHO, GPIO25 buzzer. Wokwi Community como referência para a oficina, Wi-Fi Wokwi-GUEST e gateway público de saída. Na validação de 08/12/2026, utilizou-se Hobby+ anual e Private IoT Gateway v2.0.1. Não depender de servidor acessível por conexão de entrada.
 - ThingSpeak Free: conta indicada como avaliação comercial temporária; confirmar elegibilidade gratuita não comercial acadêmica para continuidade. Até quatro canais, intervalo mínimo de 15 s por canal; adotar 20 s por canal. HTTPS com validação de certificado; chaves locais, não publicar. Até quatro estações publicam em canais separados, quinta usa rodízio; uma publicação por canal por vez. Não expor dados pessoais.
-- GitHub inicialmente privado; GitHub Pages preparado em `docs/`, publicação posterior após revisão.
+- GitHub inicialmente privado, tornado público em 08/12/2026; GitHub Pages publicado a partir de `docs/`.
 
 ## Requisitos pedagógicos
 Oficina futura de até 360 minutos, incluindo intervalo e margem. Conteúdo essencial obrigatório; complementos opcionais. Linguagem didática para alunos e acadêmica para orientadores. Instrutores preparam ambientes antes do início.

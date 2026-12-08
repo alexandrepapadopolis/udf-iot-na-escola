@@ -1,5 +1,5 @@
 # EXP01 – Conhecendo o ESP32 (controle digital)
-**Versão 0.1 – implementação inicial; validação no Wokwi e hardware pendente.**
+**Versão 0.1 – simulação executada; validação física pendente.**
 **Tempo:** 35 minutos. Público: Ensino Fundamental II e Médio. Nenhum conhecimento prévio de programação é necessário.
 
 ## O que vamos aprender?
@@ -42,8 +42,13 @@ Fundamental II: conte piscadas e descreva o que muda. Ensino Médio: compare per
 - T01-02: 500 ms por estado; observe pelo menos três ciclos completos; período nominal de 1 s. Restaure o código padrão após testar.
 - Se não funcionar: pare/desligue, confira resistor, polaridade, pino correto e GND; confira o monitor a 115200 bps. Use a simulação caso falte equipamento.
 
-Os resultados acima são expectativas, não medições. Registre os testes reais separadamente por ambiente, usando o formulário em `evidencias`. A simulação não comprova segurança elétrica do circuito físico.
+Os critérios acima são expectativas; os resultados observados estão registrados abaixo. Registre os testes reais separadamente por ambiente, usando o formulário em `evidencias`. A simulação não comprova segurança elétrica do circuito físico.
 
 ## Referências técnicas
 - Wokwi, [Diagram format](https://docs.wokwi.com/diagram-format), [LED](https://docs.wokwi.com/parts/wokwi-led), [Resistor](https://docs.wokwi.com/parts/wokwi-resistor), [ESP32](https://docs.wokwi.com/guides/esp32).
 - Espressif, [GPIO – Arduino-ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html).
+
+## Registro da simulação de 08/12/2026
+[Abrir projeto Wokwi](https://wokwi.com/projects/482852894251629569). Simulação em execução; mensagens alternadas LED ligado/desligado; código com 1000 ms por estado. Três ciclos completos e medição do período não comprovados.
+
+As capturas originais são mantidas na documentação acadêmica privada. Consulte [resultados consolidados](../../testes/STATUS-E04.md).

@@ -1,5 +1,5 @@
 # EXP05 – Monitoramento em nuvem
-**Versão:** implementação inicial v0.1, não compilada ou validada no alvo. **Tempo:** 60 min.
+**Versão:** implementação inicial v0.1, executada em simulação; hardware físico pendente. **Tempo:** 60 min.
 
 ## Questão motivadora
 Como podemos acompanhar as medições de longe?
@@ -42,7 +42,7 @@ Medir a cada 1 s; enviar a medição válida mais recente via HTTPS POST /update
 Sem internet/licença, realizar leituras locais e analisar conjunto demonstrativo rotulado; integração real permanece pendente. Preferir hardware para publicação; Wokwi sem chave por padrão.
 
 ## Evidências
-Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Links Wokwi, execução, teste físico e resultados observados permanecem pendentes.
+Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Simulação executada; consulte o registro abaixo. Testes físicos e demais cenários permanecem pendentes.
 
 
 ## Como executar
@@ -50,3 +50,10 @@ Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de c
 2. Confira as conexões e execute. No hardware, monte com USB desligado e solicite conferência do instrutor.
 3. Registre os resultados no plano de testes, sem preencher resultados esperados como observados.
 4. Antes de executar, crie `secrets.h` copiando `secrets.example.h` (no Wokwi, adicione uma aba). Configure a CA raiz da cadeia TLS vigente de api.thingspeak.com, obtida de fonte confiável, e confirme o endpoint público para EXP04. Para EXP05 use chave local de escrita. Não publique configuração com segredos; sem CA ou chave, o envio não ocorre. A amostragem nominal de 1 s é suspensa durante operações de rede bloqueantes.
+
+## Registro da simulação de 08/12/2026
+[Abrir projeto Wokwi](https://wokwi.com/projects/482855443106686977). Sensor configurado em 27 cm; leitura de 27,3 cm e LED aceso. Canal 1068828 apresenta dados recentes e histórico acumulado. HTTP/ID da entrada correspondente e intervalo não visíveis na captura.
+
+As capturas originais são mantidas na documentação acadêmica privada. Consulte [resultados consolidados](../../testes/STATUS-E04.md).
+
+O projeto compartilhado deve ficar sem chave válida. Faça cópia local/temporária para o envio e use credencial revogável.

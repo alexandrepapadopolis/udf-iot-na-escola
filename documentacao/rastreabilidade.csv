@@ -1,9 +1,9 @@
 ﻿Atividade;Descrição;Horas previstas;Horas efetivas informadas;Entregáveis;Evidências efetivas
-A01;Planejamento pedagógico e técnico;8;8;"D00; E01";A registrar
-A02;Pesquisa e sistematização;16;16;E02;A registrar
-A03;Concepção do projeto demonstrativo;16;16;"E03; E09";A registrar
-A04;Desenvolvimento, simulação, testes e validação;20;20;"E04; E05; E09";A registrar
-A05;Materiais didáticos;24;24;"E02; E03; E06; E10";A registrar
-A06;Vídeo educativo;8;8;E07;A registrar
-A07;Planejamento operacional;4;4;E08;A registrar
-A08;Instrumentos de acompanhamento e registro (substituição autorizada);4;4;E08;A registrar
+A01;Planejamento pedagógico e técnico;8;8;"D00; E01";D00 v0.3 e E01 v0.2
+A02;Pesquisa e sistematização;16;16;E02;E02 v1.0
+A03;Concepção do projeto demonstrativo;16;16;"E03; E09";"E03 especificação e guia; diagramas; repositório"
+A04;Desenvolvimento, simulação, testes e validação;20;20;"E04; E05; E09";"Cinco capturas Wokwi, gateway e canal/gráfico ThingSpeak (privadas); plano de testes parcial"
+A05;Materiais didáticos;24;24;"E02; E03; E06; E10";E02, E03, E06 e portal publicado
+A06;Vídeo educativo;8;8;E07;MP4, roteiro e legendas E07
+A07;Planejamento operacional;4;4;E08;E08 roteiro e checklists em branco
+A08;Instrumentos de acompanhamento e registro (substituição autorizada);4;4;E08;E08 formulários de registro, avaliação e acompanhamento em branco

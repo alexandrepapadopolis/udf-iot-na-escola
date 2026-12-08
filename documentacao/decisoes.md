@@ -1,7 +1,7 @@
 # Registro de decisões
 | ID | Decisão | Justificativa / situação |
 |---|---|---|
-| DEC01 | GitHub, Wokwi Community, ThingSpeak Free e GitHub Pages | Plataformas adotadas pelo estagiário. |
+| DEC01 | GitHub, Wokwi Community (oficina), Hobby+ (validação), ThingSpeak Free e GitHub Pages | Plataformas adotadas pelo estagiário. |
 | DEC02 | Oficina futura de 360 minutos | Limite definido pelo estagiário; materiais essenciais e cinco experimentos dentro do limite. |
 | DEC03 | ESP32 Dev Module, HC-SR04, buzzer passivo | Recursos informados pelo estagiário. |
 | DEC04 | EXP04 com conexão de saída | Compatível com gateway público do Wokwi; servidor local opcional físico. |
@@ -18,5 +18,5 @@
 ## E10 – Portal educacional
 - HTML/CSS estático, sem dependências externas; arquivos de distribuição copiados para `docs/`.
 - Área de estudantes e de instrutores; vídeo local; links relativos.
-- Nenhuma URL de projeto Wokwi salvo ou canal ThingSpeak é presumida. Publicação e validação experimental pendentes.
+- Portal publicado em https://alexandrepapadopolis.github.io/udf-iot-na-escola/; cinco links Wokwi registrados. Validação parcial em simulação; hardware pendente.
 - Manter documentos acadêmicos pessoais e credenciais fora da publicação.

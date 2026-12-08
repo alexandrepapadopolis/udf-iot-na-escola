@@ -1,5 +1,5 @@
 # EXP03 – Alarme de proximidade
-**Versão:** implementação inicial v0.1, não compilada ou validada no alvo. **Tempo:** 45 min.
+**Versão:** implementação inicial v0.1, executada em simulação; hardware físico pendente. **Tempo:** 45 min.
 
 ## Questão motivadora
 Como uma máquina decide quando avisar?
@@ -40,10 +40,15 @@ A cada 1 s, se medida válida ≤20 cm, LED HIGH e emitir tom de 2 kHz por 150 m
 Todos os grupos simulam se buzzer real incompatível; LED representa alarme, não substitui comprovação sonora física. Não usar som contínuo.
 
 ## Evidências
-Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Links Wokwi, execução, teste físico e resultados observados permanecem pendentes.
+Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Simulação executada; consulte o registro abaixo. Testes físicos e demais cenários permanecem pendentes.
 
 
 ## Como executar
 1. Abra https://wokwi.com/projects/new/esp32 e copie `sketch/sketch.ino` e `sketch/diagram.json`.
 2. Confira as conexões e execute. No hardware, monte com USB desligado e solicite conferência do instrutor.
 3. Registre os resultados no plano de testes, sem preencher resultados esperados como observados.
+
+## Registro da simulação de 08/12/2026
+[Abrir projeto Wokwi](https://wokwi.com/projects/482853485255457793). Leitura de 2,0 cm, alarme indicado como ligado e LED aceso. Som, desligamento e teste de limiar não comprovados.
+
+As capturas originais são mantidas na documentação acadêmica privada. Consulte [resultados consolidados](../../testes/STATUS-E04.md).

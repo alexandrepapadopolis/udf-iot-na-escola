@@ -1,5 +1,5 @@
 # EXP04 – Conectando o ESP32 à internet
-**Versão:** implementação inicial v0.1, não compilada ou validada no alvo. **Tempo:** 45 min.
+**Versão:** implementação inicial v0.1, executada em simulação; hardware físico pendente. **Tempo:** 45 min.
 
 ## Questão motivadora
 Como o ESP32 consegue conversar com um servidor?
@@ -40,7 +40,7 @@ Conectar Wi-Fi (até 20 s por tentativa), mostrar estado e IP local, sincronizar
 Se rede/endpoint indisponível, mostrar saída preparada identificada como demonstração e registrar falha real. Servidor local físico apenas como atividade opcional fora do núcleo.
 
 ## Evidências
-Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Links Wokwi, execução, teste físico e resultados observados permanecem pendentes.
+Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Simulação executada; consulte o registro abaixo. Testes físicos e demais cenários permanecem pendentes.
 
 
 ## Como executar
@@ -48,3 +48,8 @@ Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de c
 2. Confira as conexões e execute. No hardware, monte com USB desligado e solicite conferência do instrutor.
 3. Registre os resultados no plano de testes, sem preencher resultados esperados como observados.
 4. Antes de executar, crie `secrets.h` copiando `secrets.example.h` (no Wokwi, adicione uma aba). Configure a CA raiz da cadeia TLS vigente de api.thingspeak.com, obtida de fonte confiável, e confirme o endpoint público para EXP04. Para EXP05 use chave local de escrita. Não publique configuração com segredos; sem CA ou chave, o envio não ocorre. A amostragem nominal de 1 s é suspensa durante operações de rede bloqueantes.
+
+## Registro da simulação de 08/12/2026
+[Abrir projeto Wokwi](https://wokwi.com/projects/482854610865359873). HTTP 200, resposta JSON do canal público 9 com entry_id e created_at e LED aceso. IP local não visível na captura do EXP04; gateway em execução com conexões estabelecidas.
+
+As capturas originais são mantidas na documentação acadêmica privada. Consulte [resultados consolidados](../../testes/STATUS-E04.md).
