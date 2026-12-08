@@ -1,0 +1,21 @@
+E07 - Nova narracao neural masculina
+
+Extraia os arquivos em E:\GitHub\udf-iot-na-escola\videos.
+Mantenha o MP4 original E07-Video-Educativo-IoT-na-Escola-v1.0.mp4 nessa pasta.
+O Python 3 e uma conexao com a internet sao necessarios.
+O BAT instala edge-tts e imageio-ffmpeg (que fornece o FFmpeg).
+
+Amostra: gerar-video-neural.bat --amostra
+Video completo: gerar-video-neural.bat
+
+A narracao usa o servico online de voz do Microsoft Edge, por uma biblioteca
+nao oficial. O texto das legendas e enviado ao servico. Disponibilidade do
+servico, da voz e condicoes de uso devem ser verificadas no momento de uso.
+
+A voz padrao e pt-BR-AntonioNeural. O roteiro tem 57 trechos, ajustados aos
+intervalos das legendas originais. O video e copiado sem recodificacao;
+a faixa de audio anterior e substituida. O original nao e modificado.
+Confira a amostra e depois o video completo, em especial as pronuncias de
+siglas e termos tecnicos, antes de publicar.
+
+Saida: E07-Video-Educativo-IoT-na-Escola-v1.1.mp4

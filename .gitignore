@@ -35,3 +35,6 @@ Thumbs.db
 
 # Kits publicos de experimentos servidos pelo GitHub Pages
 !docs/experimentos/exp*/exp*-arquivos.zip
+
+# Videos gerados localmente
+/videos/gerador/*.mp4

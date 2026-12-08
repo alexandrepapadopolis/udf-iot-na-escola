@@ -1,0 +1,276 @@
+1
+00:00:00,000 --> 00:00:05,912
+Bem-vindos ao projeto IoT na Escola, do curso de Engenharia Mecatrônica do UDF.
+
+2
+00:00:05,912 --> 00:00:14,079
+Vamos descobrir como uma pequena placa eletrônica percebe o ambiente, toma decisões e
+envia informações pela internet.
+
+3
+00:00:14,079 --> 00:00:20,098
+Não é preciso saber programar antes de começar. Vamos aprender passo a passo.
+
+4
+00:00:20,098 --> 00:00:27,453
+Imagine um carro se aproximando de uma parede ao estacionar. Como ele consegue avisar
+que está perto demais?
+
+5
+00:00:27,453 --> 00:00:35,178
+Um sensor mede a distância. Um programa compara a medida com um limite. Um aviso
+sonoro alerta o motorista.
+
+6
+00:00:35,178 --> 00:00:43,304
+Essa combinação de componentes e instruções é um exemplo de tecnologia que podemos
+estudar com nossos próprios circuitos.
+
+7
+00:00:43,304 --> 00:00:52,685
+Um sistema ciberfísico liga o mundo físico ao mundo digital. Ele pode perceber o ambiente,
+processar informações e produzir uma ação.
+
+8
+00:00:52,685 --> 00:01:03,142
+Internet das Coisas, ou IoT, é a conexão de objetos à rede para trocar informações. Um
+dispositivo conectado pode enviar dados para outro lugar.
+
+9
+00:01:03,142 --> 00:01:12,326
+Nem todo sistema automático usa internet. Mas, quando acrescentamos comunicação pela
+rede, surgem novas possibilidades.
+
+10
+00:01:12,326 --> 00:01:21,375
+O ESP32 é o centro dos nossos experimentos. Ele contém um microcontrolador, um pequeno
+computador que executa instruções.
+
+11
+00:01:21,375 --> 00:01:29,880
+Os pinos, chamados GPIO, recebem ou enviam sinais elétricos. Alguns ligam componentes;
+outros recebem sinais.
+
+12
+00:01:29,880 --> 00:01:37,376
+A placa pode ser alimentada e programada por um cabo USB. Também possui comunicação
+por Wi-Fi.
+
+13
+00:01:37,376 --> 00:01:46,390
+Antes de montar ou modificar um circuito, desconecte o cabo USB. Confira os pinos e peça ao
+instrutor para revisar a montagem.
+
+14
+00:01:46,390 --> 00:01:56,220
+Os pinos do ESP32 trabalham com sinais de três vírgula três volts. Nunca conecte
+diretamente um sinal de cinco volts a esses pinos.
+
+15
+00:01:56,220 --> 00:02:03,840
+Um LED é um componente que emite luz. Ele possui dois terminais, e a corrente precisa
+passar no sentido correto.
+
+16
+00:02:03,840 --> 00:02:13,170
+O resistor de trezentos e trinta ohms limita a corrente. Ligamos o GPIO vinte e três ao resistor
+e ao LED, que retorna ao terra do circuito.
+
+17
+00:02:13,170 --> 00:02:19,978
+Quando o programa coloca o pino em nível alto, o LED acende. Em nível baixo, ele apaga.
+
+18
+00:02:19,978 --> 00:02:28,737
+Programar é escrever instruções para uma máquina. A função setup prepara a placa uma
+vez. A função loop repete as tarefas.
+
+19
+00:02:28,737 --> 00:02:35,505
+A instrução if significa se. Ela permite que o programa escolha uma ação conforme uma
+condição.
+
+20
+00:02:35,505 --> 00:02:42,558
+Por exemplo, se a distância medida estiver abaixo de um limite, a placa poderá ligar um
+aviso.
+
+21
+00:02:42,558 --> 00:02:50,929
+No primeiro experimento, vamos fazer o LED piscar. O programa espera mil milissegundos,
+ou um segundo, em cada estado.
+
+22
+00:02:50,929 --> 00:03:00,414
+Se diminuirmos esse intervalo para quinhentos milissegundos, o LED piscará mais rápido.
+Observe a mudança e explique por que ela acontece.
+
+23
+00:03:00,414 --> 00:03:09,430
+O sensor ultrassônico HC-SR04 mede distâncias sem tocar no objeto. Ele emite um pulso de
+som que não conseguimos ouvir.
+
+24
+00:03:09,430 --> 00:03:18,459
+O som viaja até o objeto, retorna como eco e é recebido pelo sensor. O programa usa o
+tempo desse percurso para calcular a distância.
+
+25
+00:03:18,459 --> 00:03:25,453
+Como o som faz a viagem de ida e volta, precisamos considerar apenas metade do percurso
+total.
+
+26
+00:03:25,453 --> 00:03:35,045
+O sensor convencional utiliza cinco volts. O sinal de retorno, chamado ECHO, precisa de
+proteção antes de chegar ao ESP32.
+
+27
+00:03:35,045 --> 00:03:44,147
+Dois resistores, de dois vírgula dois e três vírgula três quilohms, formam um divisor de tensão
+que reduz o sinal para cerca de três volts.
+
+28
+00:03:44,147 --> 00:03:49,397
+O instrutor deve conferir essa ligação antes de alimentar o circuito.
+
+29
+00:03:49,397 --> 00:03:57,913
+No segundo experimento, o pino de disparo, TRIG, usa o GPIO dezoito. O retorno protegido
+chega ao GPIO dezenove.
+
+30
+00:03:57,913 --> 00:04:06,804
+Coloque um alvo a dez, trinta e sessenta centímetros. Compare as distâncias indicadas no
+monitor serial com as medidas da régua.
+
+31
+00:04:06,804 --> 00:04:14,744
+O LED indica uma leitura válida. Registre apenas os valores que você realmente observar
+durante a atividade.
+
+32
+00:04:14,744 --> 00:04:23,366
+No terceiro experimento, vamos transformar a medida em um alarme. O buzzer passivo
+produz som quando recebe um sinal adequado.
+
+33
+00:04:23,366 --> 00:04:30,360
+Utilizaremos o GPIO vinte e cinco e um buzzer compatível, com montagem conferida pelo
+instrutor.
+
+34
+00:04:30,360 --> 00:04:36,297
+Como existe apenas um buzzer físico, as equipes farão rodízio ou simulação.
+
+35
+00:04:36,297 --> 00:04:43,999
+Se a distância medida for válida e não ultrapassar vinte centímetros, o programa acende o
+LED e produz um som breve.
+
+36
+00:04:43,999 --> 00:04:54,268
+Se a distância for maior, ou se a medida for inválida, o alarme permanece desligado.
+Experimente posições diferentes e observe a decisão do programa.
+
+37
+00:04:54,268 --> 00:05:02,016
+Esse é um exemplo de automação: a máquina responde a uma condição sem precisar de
+uma ordem humana a cada medida.
+
+38
+00:05:02,016 --> 00:05:11,053
+Wi-Fi permite ligar a placa a uma rede sem fios. Mas estar conectado ao Wi-Fi não significa
+necessariamente ter acesso à internet.
+
+39
+00:05:11,053 --> 00:05:21,833
+Para conversar com um serviço remoto, o programa utiliza HTTPS. Esse protocolo protege a
+comunicação e exige uma configuração de segurança correta.
+
+40
+00:05:21,833 --> 00:05:27,186
+O instrutor prepara a rede e os recursos necessários antes da oficina.
+
+41
+00:05:27,186 --> 00:05:35,025
+No quarto experimento, o ESP32 tenta conectar-se à rede e solicitar uma informação a um
+serviço remoto.
+
+42
+00:05:35,025 --> 00:05:43,749
+O endereço de rede local indica que a placa entrou na rede. Uma resposta esperada do
+servidor indica que a comunicação funcionou.
+
+43
+00:05:43,749 --> 00:05:52,072
+Observe as mensagens no monitor serial. Nunca publique senhas ou outras credenciais
+utilizadas na configuração.
+
+44
+00:05:52,072 --> 00:06:02,424
+Computação em nuvem significa utilizar recursos computacionais acessíveis pela rede. Um
+serviço pode receber e armazenar dados de vários dispositivos.
+
+45
+00:06:02,424 --> 00:06:09,045
+No nosso projeto, usaremos o ThingSpeak. Cada canal organiza as informações recebidas.
+
+46
+00:06:09,045 --> 00:06:14,087
+O campo um será usado para guardar a distância em centímetros.
+
+47
+00:06:14,087 --> 00:06:26,045
+No quinto experimento, o ESP32 mede a distância e tenta enviá-la ao ThingSpeak por HTTPS.
+O código utiliza um intervalo mínimo de vinte segundos entre tentativas.
+
+48
+00:06:26,045 --> 00:06:35,231
+Uma resposta HTTP duzentos, acompanhada de um identificador de entrada positivo,
+confirma que o serviço aceitou a publicação.
+
+49
+00:06:35,231 --> 00:06:43,535
+Leituras inválidas não devem ser enviadas. A chave de escrita deve permanecer protegida e
+fora do repositório público.
+
+50
+00:06:43,535 --> 00:06:54,242
+No gráfico, o eixo horizontal representa o horário. O eixo vertical representa a distância em
+centímetros. Cada ponto corresponde a uma medida registrada.
+
+51
+00:06:54,242 --> 00:07:03,117
+Este gráfico é um exemplo fictício, criado para explicar a leitura dos dados. Ele não
+representa uma simulação ou um teste realizado.
+
+52
+00:07:03,117 --> 00:07:10,681
+Durante a oficina, procure relacionar as mudanças do gráfico aos movimentos do objeto
+diante do sensor.
+
+53
+00:07:10,681 --> 00:07:19,358
+Os cinco experimentos formam uma sequência. Primeiro, controlamos uma luz. Depois,
+medimos distâncias e criamos um alarme.
+
+54
+00:07:19,358 --> 00:07:28,357
+Em seguida, conectamos a placa à internet e enviamos informações para a nuvem. Cada
+passo aproveita o que aprendemos antes.
+
+55
+00:07:28,357 --> 00:07:37,676
+Pense em um problema da sua escola, da sua casa ou da agricultura. Que informação seria
+útil medir? Que ação poderia ser automática?
+
+56
+00:07:37,676 --> 00:07:47,371
+Sensores, programas, atuadores e redes podem trabalhar juntos para resolver problemas
+reais. Converse com sua equipe e registre uma ideia.
+
+57
+00:07:47,371 --> 00:07:56,000
+Agora é sua vez de experimentar. Siga o guia prático, respeite as orientações de segurança e
+divirta-se aprendendo.
