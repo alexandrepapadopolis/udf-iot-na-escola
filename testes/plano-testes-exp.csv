@@ -1,0 +1,17 @@
+﻿ID;Experimento;Procedimento;Resultado esperado;Ambiente real;Data;Versao;Resultado observado;Status;Evidencia
+T01-01;EXP01;Executar padrão de 1 s ligado e 1 s desligado.;Três ciclos completos, estados coerentes com serial.;;;;;Pendente;
+T01-02;EXP01;Alterar os dois intervalos para 500 ms.;Período de aproximadamente 1 s, LED pisca mais rápido.;;;;;Pendente;
+T02-01;EXP02;"Selecionar 10, 30 e 60 cm no simulador; observar 3 leituras por ponto.";Valores dentro de ±1 cm no simulador.;;;;;Pendente;
+T02-02;EXP02;Medir alvo a 10, 30 e 60 cm com régua, três leituras por ponto.;"Diferença até ±2 cm como critério didático inicial; investigar desvios.";;;;;Pendente;
+T02-03;EXP02;Com USB desligado, retirar sinal TRIG e religar para testar ausência de eco.;Timeout, mensagem inválida, LED apagado, sem travamento.;;;;;Pendente;
+T02-04;EXP02;Conferir ECHO com instrumento apropriado no hardware.;"Nível alto compatível com GPIO de 3,3 V; sem conexão direta de 5 V.";;;;;Pendente;
+T03-01;EXP03;"Usar 10 cm e 30 cm; depois 20 cm em simulação ou teste lógico.";"10 e 20 cm: LED aceso e pulso sonoro; 30 cm: ambos desligados (considerar precisão da medida).";;;;;Pendente;
+T03-02;EXP03;Induzir ausência de eco conforme T02-03.;Alarme desligado e aviso de medição inválida.;;;;;Pendente;
+T03-03;EXP03;Confirmar tipo/tensão/corrente do buzzer antes de teste físico.;"Acionamento compatível ou não executar ligação; registrar alternativa.";;;;;Pendente;
+T04-01;EXP04;Executar com rede e HTTPS válidos.;"IP local e HTTP 200 com resposta esperada; LED aceso.";;;;;Pendente;
+T04-02;EXP04;Usar SSID incorreto ou desconectar Wi-Fi.;"Falha informada dentro de 20 s por tentativa; LED apagado, retentativa controlada.";;;;;Pendente;
+T04-03;EXP04;Usar caminho de serviço inválido ou testar falha TLS em ambiente controlado.;"Sem indicação de sucesso; mensagem de erro; não desabilitar TLS.";;;;;Pendente;
+T05-01;EXP05;Manter 10, 30 e 60 cm até confirmar pelo menos uma entrada por posição.;"Três entradas aceitas com IDs positivos, field1 e gráfico coerentes; timestamps ≥20 s entre tentativas do mesmo publicador.";;;;;Pendente;
+T05-02;EXP05;Usar chave inválida temporariamente ou retirar rede.;"Publicação não marcada como aceita, LED apagado; espera ≥20 s entre tentativas.";;;;;Pendente;
+T05-03;EXP05;Produzir medição inválida conforme T02-03.;Nenhuma publicação de leitura inválida ou desatualizada.;;;;;Pendente;
+T05-04;EXP05;Conferir quatro canais/rodízio e inspecionar arquivos/evidências.;"Um publicador por canal; quinto grupo sem concorrência; nenhuma chave ou dado pessoal exposto.";;;;;Pendente;

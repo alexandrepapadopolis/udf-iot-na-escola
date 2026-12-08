@@ -1,13 +1,43 @@
 # EXP03 – Alarme de proximidade
-**Estado:** especificação preliminar, não validada. Tempo máximo de referência: 45 minutos.
+**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 45 min.
+
+## Questão motivadora
+Como uma máquina decide quando avisar?
 
 ## Objetivo
-Acionar o buzzer passivo conforme a distância; usar rodízio ou simulação.
+Compreender o uso da condição de distância para acionar um atuador.
 
-## A desenvolver no E03–E04
-- Lista de componentes e pinagem conferidas.
-- Diagramas esquemático e de montagem, com níveis de tensão.
-- Passos, código C/C++ comentado, simulação Wokwi e instruções Arduino IDE.
-- Procedimentos de teste, resultados esperados e observados (separados), evidências e questões didáticas.
+## Componentes
+Kit EXP02 + buzzer passivo piezoelétrico 3,3 V de referência, resistor 330 Ω adicional, jumpers. Um buzzer físico, rodízio ou demonstração central.
 
-Não energizar circuito sem conferir conexões. A versão definitiva deve respeitar a duração da oficina.
+## Conexões
+Manter sensor e LED; GPIO25 → 330 Ω → buzzer positivo; negativo → GND. Para o buzzer real, aplicar condição de compatibilidade da especificação comum; se desconhecido, não conectar. Consultar [especificação comum](../ESPECIFICACAO-COMUM.md).
+
+## Comportamento do programa
+A cada 1 s, se medida válida ≤20 cm, LED HIGH e emitir tom de 2 kHz por 150 ms; desligar tom após 150 ms. Se >20 cm ou medida inválida, LED LOW e buzzer desligado. Mostrar distância e estado do alarme. Alteração opcional guiada para 30 cm.
+
+## Sequência didática
+| Min | Etapa |
+|---:|---|
+| 5 | Apresentar exemplo de sensor de estacionamento. |
+| 10 | Preparar buzzer no grupo de demonstração e simulação nos demais. |
+| 12 | Executar e comparar perto/longe. |
+| 10 | Rodízio ou demonstração; testar limiar. |
+| 8 | Registrar e explicar decisão; ajustar limiar se houver tempo. |
+
+## Adaptação ao público
+- Fundamental II: Prever quando o som ocorre; comparar objeto perto e longe.
+- Ensino Médio: Interpretar if, operador ≤ e parâmetro de limiar; explicar ausência de eco.
+
+## Testes de aceitação (planejados)
+| ID | Procedimento | Resultado esperado |
+|---|---|---|
+| T03-01 | Usar 10 cm e 30 cm; depois 20 cm em simulação ou teste lógico. | 10 e 20 cm: LED aceso e pulso sonoro; 30 cm: ambos desligados (considerar precisão da medida). |
+| T03-02 | Induzir ausência de eco conforme T02-03. | Alarme desligado e aviso de medição inválida. |
+| T03-03 | Confirmar tipo/tensão/corrente do buzzer antes de teste físico. | Acionamento compatível ou não executar ligação; registrar alternativa. |
+
+## Contingência
+Todos os grupos simulam se buzzer real incompatível; LED representa alarme, não substitui comprovação sonora física. Não usar som contínuo.
+
+## Evidências
+Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.

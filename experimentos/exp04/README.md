@@ -1,13 +1,43 @@
 # EXP04 – Conectando o ESP32 à internet
-**Estado:** especificação preliminar, não validada. Tempo máximo de referência: 45 minutos.
+**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 45 min.
+
+## Questão motivadora
+Como o ESP32 consegue conversar com um servidor?
 
 ## Objetivo
-Conectar ao Wi-Fi e efetuar uma requisição de saída a um serviço externo; servidor local apenas como complemento físico.
+Distinguir associação ao Wi-Fi de uma comunicação real com serviço remoto.
 
-## A desenvolver no E03–E04
-- Lista de componentes e pinagem conferidas.
-- Diagramas esquemático e de montagem, com níveis de tensão.
-- Passos, código C/C++ comentado, simulação Wokwi e instruções Arduino IDE.
-- Procedimentos de teste, resultados esperados e observados (separados), evidências e questões didáticas.
+## Componentes
+Kit EXP02 sem buzzer; manter sensor montado, TRIG LOW, não medir nesta atividade. Computador e rede autorizada.
 
-Não energizar circuito sem conferir conexões. A versão definitiva deve respeitar a duração da oficina.
+## Conexões
+Desligar USB e remover buzzer antes de iniciar. Manter GPIO23/LED e HC-SR04 protegido conforme EXP02; GPIO18 LOW. Não há circuito adicional de rede. Consultar [especificação comum](../ESPECIFICACAO-COMUM.md).
+
+## Comportamento do programa
+Conectar Wi-Fi (até 20 s por tentativa), mostrar estado e IP local, sincronizar relógio (até 20 s); realizar GET HTTPS em endpoint público de leitura de demonstração ThingSpeak (referência: /channels/9/feeds/last.json, confirmar disponibilidade). Mostrar status HTTP e breve resposta sem dados pessoais. LED acende somente após resposta HTTP 200 com conteúdo esperado; apagar em falha. Repetir a pedido do instrutor ou a cada 20 s no máximo, com timeout de 10 s na requisição; reconectar com espera, sem laço infinito. Sem chave de escrita.
+
+## Sequência didática
+| Min | Etapa |
+|---:|---|
+| 7 | Explicar Wi-Fi, IP e servidor. |
+| 8 | Preparar projeto e rede; verificar circuito. |
+| 12 | Executar conexão e observar o IP e resposta. |
+| 10 | Testar falha de conexão ou serviço, recuperar. |
+| 8 | Explicar diferença entre rede local e internet. |
+
+## Adaptação ao público
+- Fundamental II: Identificar o caminho ESP32 → Wi-Fi → internet → servidor.
+- Ensino Médio: Interpretar IP, GET, código 200 e erro; distinguir endereço local de serviço remoto.
+
+## Testes de aceitação (planejados)
+| ID | Procedimento | Resultado esperado |
+|---|---|---|
+| T04-01 | Executar com rede e HTTPS válidos. | IP local e HTTP 200 com resposta esperada; LED aceso. |
+| T04-02 | Usar SSID incorreto ou desconectar Wi-Fi. | Falha informada dentro de 20 s por tentativa; LED apagado, retentativa controlada. |
+| T04-03 | Usar caminho de serviço inválido ou testar falha TLS em ambiente controlado. | Sem indicação de sucesso; mensagem de erro; não desabilitar TLS. |
+
+## Contingência
+Se rede/endpoint indisponível, mostrar saída preparada identificada como demonstração e registrar falha real. Servidor local físico apenas como atividade opcional fora do núcleo.
+
+## Evidências
+Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.

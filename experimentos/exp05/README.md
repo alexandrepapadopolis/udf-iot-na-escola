@@ -1,13 +1,45 @@
 # EXP05 – Monitoramento em nuvem
-**Estado:** especificação preliminar, não validada. Tempo máximo de referência: 60 minutos.
+**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 60 min.
+
+## Questão motivadora
+Como podemos acompanhar as medições de longe?
 
 ## Objetivo
-Enviar distâncias ao ThingSpeak e interpretar os gráficos.
+Integrar sensor, processamento, rede e armazenamento; interpretar gráfico temporal.
 
-## A desenvolver no E03–E04
-- Lista de componentes e pinagem conferidas.
-- Diagramas esquemático e de montagem, com níveis de tensão.
-- Passos, código C/C++ comentado, simulação Wokwi e instruções Arduino IDE.
-- Procedimentos de teste, resultados esperados e observados (separados), evidências e questões didáticas.
+## Componentes
+Kit EXP02 sem buzzer; Wi-Fi, canal ThingSpeak pré-configurado e credencial temporária/local conforme ambiente; até quatro canais, um por estação ativa.
 
-Não energizar circuito sem conferir conexões. A versão definitiva deve respeitar a duração da oficina.
+## Conexões
+Manter exatamente montagem EXP02 (LED GPIO23 e sensor com divisor); não instalar buzzer. A integração em nuvem é por software. Consultar [especificação comum](../ESPECIFICACAO-COMUM.md).
+
+## Comportamento do programa
+Medir a cada 1 s; enviar a medição válida mais recente via HTTPS POST /update (field1=distancia_cm, Write API Key em cabeçalho THINGSPEAKAPIKEY); uma tentativa por canal a cada ≥20 s. Envio aceito somente HTTP 200 e corpo com ID inteiro positivo; 0/erro = falha. LED acende após publicação aceita e apaga em falha, perda de rede ou leitura inválida. Nunca enviar zero por ausência de eco; não enviar leitura antiga, esperar nova medida válida. Serial mostra distância, status e ID, sem chaves. Relógio sincronizado/CA válida; reconexão e timeout conforme EXP04.
+
+## Sequência didática
+| Min | Etapa |
+|---:|---|
+| 8 | Explicar canal, campo e gráfico. |
+| 10 | Abrir dashboard preparado e conferir estações. |
+| 15 | Executar envio e mover alvo em três posições por ≥20 s. |
+| 12 | Comparar serial, entradas e gráfico; rodízio do quinto grupo. |
+| 8 | Demonstrar erro de publicação sem expor chave. |
+| 7 | Registrar evidência e explicar percurso do dado. |
+
+## Adaptação ao público
+- Fundamental II: Observar três pontos no gráfico e explicar de onde vieram.
+- Ensino Médio: Relacionar timestamps, intervalo de envio e taxa local de amostragem; interpretar rejeição de escrita.
+
+## Testes de aceitação (planejados)
+| ID | Procedimento | Resultado esperado |
+|---|---|---|
+| T05-01 | Manter 10, 30 e 60 cm até confirmar pelo menos uma entrada por posição. | Três entradas aceitas com IDs positivos, field1 e gráfico coerentes; timestamps ≥20 s entre tentativas do mesmo publicador. |
+| T05-02 | Usar chave inválida temporariamente ou retirar rede. | Publicação não marcada como aceita, LED apagado; espera ≥20 s entre tentativas. |
+| T05-03 | Produzir medição inválida conforme T02-03. | Nenhuma publicação de leitura inválida ou desatualizada. |
+| T05-04 | Conferir quatro canais/rodízio e inspecionar arquivos/evidências. | Um publicador por canal; quinto grupo sem concorrência; nenhuma chave ou dado pessoal exposto. |
+
+## Contingência
+Sem internet/licença, realizar leituras locais e analisar conjunto demonstrativo rotulado; integração real permanece pendente. Preferir hardware para publicação; Wokwi sem chave por padrão.
+
+## Evidências
+Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.

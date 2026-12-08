@@ -1,12 +1,12 @@
 # Linha de base – IoT na Escola
-Versão 0.3 de trabalho | 08/12/2026
+Versão 0.4 de trabalho | 08/12/2026
 
 ## Recursos e restrições
 - Cinco ESP32 Dev Module; no Wokwi, `wokwi-esp32-devkit-v1`. Conferir pinagem e variante física antes da montagem.
-- 36 HC-SR04; no Wokwi, `wokwi-hc-sr04`. Alimentação 5 V, terra comum, adequação do ECHO a 3,3 V (divisor preliminar 1 kΩ em série e 2 kΩ para GND; conferir níveis e tolerâncias).
-- Um buzzer passivo (`wokwi-buzzer`); PWM e eventual driver conforme tensão/corrente do componente real. Rodízio ou demonstração.
+- 36 HC-SR04; no Wokwi, `wokwi-hc-sr04`. Alimentação 5 V, terra comum, adequação do ECHO a 3,3 V (divisor definido no E03: 2,2 kΩ em série e 3,3 kΩ para GND, 1%; conferir níveis e tolerâncias).
+- Um buzzer passivo (`wokwi-buzzer`); PWM em GPIO25, piezo de 3,3 V de baixa corrente com resistor série 330 Ω; se incompatível, validar driver ou usar simulação. Rodízio ou demonstração.
 - LEDs comuns, resistores de 330 Ω, jumpers, protoboards, cabos USB; disponibilidade física a conferir antes da oficina.
-- Arduino IDE, framework Arduino, C/C++. Wokwi Community no navegador, Wi-Fi Wokwi-GUEST, gateway público de saída. Não depender de servidor acessível por conexão de entrada.
+- Arduino IDE, framework Arduino, C/C++; GPIO23 LED, GPIO18 TRIG, GPIO19 ECHO, GPIO25 buzzer. Wokwi Community no navegador, Wi-Fi Wokwi-GUEST, gateway público de saída. Não depender de servidor acessível por conexão de entrada.
 - ThingSpeak Free: conta indicada como avaliação comercial temporária; confirmar elegibilidade gratuita não comercial acadêmica para continuidade. Até quatro canais, intervalo mínimo de 15 s por canal; adotar 20 s por canal. HTTPS com validação de certificado; chaves locais, não publicar. Até quatro estações publicam em canais separados, quinta usa rodízio; uma publicação por canal por vez. Não expor dados pessoais.
 - GitHub inicialmente privado; GitHub Pages preparado em `docs/`, publicação posterior após revisão.
 
@@ -21,3 +21,5 @@ TCE 100 h. Horas efetivas informadas pelo estagiário iguais às previstas; data
 - https://thingspeak.mathworks.com/pages/license_faq
 - https://thingspeak.mathworks.com/prices/thingspeak_academic
 - https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+Detalhes técnicos: experimentos/ESPECIFICACAO-COMUM.md (E03 v0.1).

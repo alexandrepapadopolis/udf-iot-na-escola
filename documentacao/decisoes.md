@@ -9,3 +9,8 @@
 | DEC06 | Repositório inicialmente privado | Revisar dados, credenciais e direitos antes da abertura. |
 | DEC07 | Oficina presencial substituída por instrumentos de registro | Autorização informada pelo estagiário; não simular comprovação de execução. |
 | DEC08 | Licenças propostas: MIT (código), CC BY 4.0 (materiais próprios) | Pendentes de revisão de titularidade e autorização de publicação; não constituem concessão de licença. |
+
+| DEC09 | GPIO23 LED, GPIO18 TRIG, GPIO19 ECHO, GPIO25 buzzer | Padronização para montagem progressiva; teste físico pendente. |
+| DEC10 | Divisor 2,2 kΩ/3,3 kΩ, 1% | 3,0 V nominais com ECHO de 5 V; substitui valores preliminares. |
+| DEC11 | EXP03 limiar 20 cm, pulso sonoro de 150 ms | Simplificação pedagógica e rodízio; validar buzzer real. |
+| DEC12 | EXP04 leitura pública HTTPS; EXP05 envio field1 | Evita dependência de entrada no gateway público; testar endpoint, CA, sincronização e chaves temporárias. |

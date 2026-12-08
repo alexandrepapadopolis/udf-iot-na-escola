@@ -1,13 +1,44 @@
 # EXP02 – Medição de distância
-**Estado:** especificação preliminar, não validada. Tempo máximo de referência: 40 minutos.
+**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 40 min.
+
+## Questão motivadora
+Como um sensor mede sem tocar no objeto?
 
 ## Objetivo
-Medir distâncias com o HC-SR04 e interpretar o monitor serial.
+Relacionar emissão, eco e tempo de retorno à distância; interpretar centímetros.
 
-## A desenvolver no E03–E04
-- Lista de componentes e pinagem conferidas.
-- Diagramas esquemático e de montagem, com níveis de tensão.
-- Passos, código C/C++ comentado, simulação Wokwi e instruções Arduino IDE.
-- Procedimentos de teste, resultados esperados e observados (separados), evidências e questões didáticas.
+## Componentes
+Kit EXP01 mantido + HC-SR04, resistores 2,2 kΩ e 3,3 kΩ (1%), jumpers, régua e alvo.
 
-Não energizar circuito sem conferir conexões. A versão definitiva deve respeitar a duração da oficina.
+## Conexões
+Manter LED no GPIO23. VCC do HC-SR04 em 5 V; GND comum; TRIG no GPIO18; ECHO no divisor 2,2 kΩ/3,3 kΩ com nó no GPIO19. Consultar [especificação comum](../ESPECIFICACAO-COMUM.md).
+
+## Comportamento do programa
+Medir a cada 1 s conforme especificação comum; calcular duração/58,0 e imprimir com uma casa decimal. LED aceso quando leitura válida, apagado se inválida; imprimir “Sem medição válida” no timeout ou fora da faixa.
+
+## Sequência didática
+| Min | Etapa |
+|---:|---|
+| 5 | Explicar eco e prever resultado. |
+| 12 | Adicionar sensor e divisor; conferir com instrutor. |
+| 10 | Executar programa e mover alvo/controle do Wokwi. |
+| 8 | Registrar três valores (10, 30 e 60 cm). |
+| 5 | Comparar e explicar resultado. |
+
+## Adaptação ao público
+- Fundamental II: Aproximar e afastar objeto, ler números e comparar maior/menor.
+- Ensino Médio: Calcular distância a partir de tempo em µs e discutir diferença entre régua e sensor.
+
+## Testes de aceitação (planejados)
+| ID | Procedimento | Resultado esperado |
+|---|---|---|
+| T02-01 | Selecionar 10, 30 e 60 cm no simulador; observar 3 leituras por ponto. | Valores dentro de ±1 cm no simulador. |
+| T02-02 | Medir alvo a 10, 30 e 60 cm com régua, três leituras por ponto. | Diferença até ±2 cm como critério didático inicial; investigar desvios. |
+| T02-03 | Com USB desligado, retirar sinal TRIG e religar para testar ausência de eco. | Timeout, mensagem inválida, LED apagado, sem travamento. |
+| T02-04 | Conferir ECHO com instrumento apropriado no hardware. | Nível alto compatível com GPIO de 3,3 V; sem conexão direta de 5 V. |
+
+## Contingência
+Sem régua ou sensor, usar controle de distância do Wokwi. Investigar alvo inclinado, falta de GND e divisor; não eliminar proteção.
+
+## Evidências
+Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.
