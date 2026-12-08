@@ -1,0 +1,2 @@
+# E04 – Implementação EXP01 (v0.1)
+Extraia na raiz do repositório existente. O pacote substitui o README de exp01 e os modelos de evidência desse experimento; confira alterações locais antes de sobrescrever. Abra o README de exp01 para montar e simular. Não substitui os documentos gerais, nem modifica outros experimentos. Atualize o registro de entregáveis somente após os testes reais. As referências de tempo e pinagem são as de E03 v0.1. O Wokwi usa circuito direto equivalente e o esquema de protoboard é fornecido separadamente. Não há link de projeto salvo ainda.
