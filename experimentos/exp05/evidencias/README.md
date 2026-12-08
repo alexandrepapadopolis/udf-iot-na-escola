@@ -1,3 +1,1 @@
-# EXP05 – Evidencias
-
-Reservado para os arquivos do experimento após especificação, desenvolvimento e revisão. Não representa teste executado.
+Resultados pendentes. Registre data, versão, ambiente e resultado observado. Não inclua chaves ou imagens de menores sem autorização.

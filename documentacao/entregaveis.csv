@@ -1,13 +1,13 @@
 ﻿ID;Produto;Situação
-D00;Documento de visão;Revisão 0.3
-E01;Plano pedagógico;Revisão 0.2
-E02;Apostila;Pendente
-E03;Guia prático;Especificação técnica e pedagógica v0.1, implementação pendente
-E04;Simulação e testes;Pendente
-E05;ThingSpeak;Planejado
-E06;Apresentação;Pendente
-E07;Vídeo;Pendente
-E08;Manual e instrumentos;Pendente
-E09;Repositório GitHub;"Estrutura local preparada; publicação pendente"
-E10;GitHub Pages;"Estrutura inicial; publicação pendente"
-E11;Relatório final;"Em desenvolvimento; privado"
+D00;Documento de visão;v0.3 produzido
+E01;Plano pedagógico;v0.2 produzido
+E02;Apostila;v1.0 produzido
+E03;Guia prático;"v1.0 produzido; especificação v0.1"
+E04;Simulação e testes;"Implementações preparadas; validação no alvo pendente"
+E05;ThingSpeak;"Configuração documentada; execução pendente"
+E06;Apresentação;v1.0 produzido
+E07;Vídeo;v1.0 produzido
+E08;Manual e instrumentos;"v1.0 produzido; formulários em branco"
+E09;Repositório GitHub;"Pacote local consolidado; publicação não verificada"
+E10;GitHub Pages;"v1.0 portal estático preparado; publicação pendente"
+E11;Relatório final;"v0.4 em desenvolvimento; privado; fora do pacote"

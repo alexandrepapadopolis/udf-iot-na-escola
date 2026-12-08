@@ -1,22 +1,17 @@
 # IoT na Escola
 ## Aprendendo Internet das Coisas com ESP32
-Projeto educacional de apoio às atividades de extensão universitária em Engenharia Mecatrônica – UDF. Destina-se ao Ensino Fundamental II e ao Ensino Médio, com mediação de instrutores.
+Projeto educacional de apoio à extensão universitária em Engenharia Mecatrônica – UDF, para estudantes do Ensino Fundamental II e Médio.
 
-**Estado:** estrutura inicial de desenvolvimento. Experimentos, materiais, integrações e portal ainda não validados ou publicados. A oficina será executada futuramente por instrutores, não pelo estagiário.
+**Estado:** materiais didáticos produzidos, cinco implementações iniciais e portal estático preparados. Compilação no alvo, simulação no Wokwi, teste físico, configuração e integração ThingSpeak e publicação GitHub/Pages ainda dependem de execução. A oficina é futura e não foi realizada pelo estagiário.
 
 ## Comece aqui
-- [Linha de base técnica e pedagógica](planejamento/linha-de-base.md)
-- [Cronograma da oficina](planejamento/roteiro-360-min.md)
-- [Experimentos](experimentos/README.md)
-- [Fundamentos](fundamentos/README.md)
-- [Integração ThingSpeak](thingspeak/README.md)
-- [Testes e evidências](testes/README.md)
-- [Instrumentos da oficina](oficina/README.md)
-- [Controle de entregáveis e rastreabilidade](documentacao/README.md)
-- [Instruções de instalação e publicação](INSTALACAO.md)
+- [Portal educacional (prévia local)](docs/index.html)
+- [Linha de base](planejamento/linha-de-base.md)
+- [Cronograma de 360 minutos](planejamento/roteiro-360-min.md)
+- [Fundamentos](fundamentos/) · [Experimentos](experimentos/) · [Apresentação](apresentacoes/) · [Vídeo](videos/)
+- [ThingSpeak](thingspeak/CONFIGURACAO.md) · [Manual e instrumentos](oficina/)
+- [Testes e evidências](testes/STATUS-E04.md) · [Controle dos entregáveis](documentacao/entregaveis.csv)
+- [Instalação e publicação](INSTALACAO.md) · [Publicação do portal](PUBLICAR-PORTAL.md)
 
-## Plataformas
-ESP32 Dev Module, Arduino IDE (C/C++), Wokwi Community, ThingSpeak Free, GitHub e GitHub Pages. A oficina prevê 360 minutos, incluindo cinco experimentos, intervalo, avaliação e margem de contingência.
-
-## Segurança e privacidade
-Montar circuitos desenergizados, sob orientação; não aplicar 5 V aos GPIO do ESP32. Não publicar senhas, chaves, TCE, relatório acadêmico, dados de estudantes nem registros identificáveis. A documentação pública e a licença serão revisadas antes da abertura do repositório.
+## Segurança e continuidade
+ESP32 Dev Module, Arduino, Wokwi Community, ThingSpeak Free. Use o divisor do ECHO e confira o buzzer físico. Não publique chaves, senhas, TCE, relatório acadêmico, registros de participantes nem documentos pessoais. A licença e a divulgação pública dependem de revisão e autorização dos titulares.

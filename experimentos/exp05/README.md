@@ -1,5 +1,5 @@
 # EXP05 – Monitoramento em nuvem
-**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 60 min.
+**Versão:** implementação inicial v0.1, não compilada ou validada no alvo. **Tempo:** 60 min.
 
 ## Questão motivadora
 Como podemos acompanhar as medições de longe?
@@ -42,4 +42,11 @@ Medir a cada 1 s; enviar a medição válida mais recente via HTTPS POST /update
 Sem internet/licença, realizar leituras locais e analisar conjunto demonstrativo rotulado; integração real permanece pendente. Preferir hardware para publicação; Wokwi sem chave por padrão.
 
 ## Evidências
-Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.
+Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Links Wokwi, execução, teste físico e resultados observados permanecem pendentes.
+
+
+## Como executar
+1. Abra https://wokwi.com/projects/new/esp32 e copie `sketch/sketch.ino` e `sketch/diagram.json`.
+2. Confira as conexões e execute. No hardware, monte com USB desligado e solicite conferência do instrutor.
+3. Registre os resultados no plano de testes, sem preencher resultados esperados como observados.
+4. Antes de executar, crie `secrets.h` copiando `secrets.example.h` (no Wokwi, adicione uma aba). Configure a CA raiz da cadeia TLS vigente de api.thingspeak.com, obtida de fonte confiável, e confirme o endpoint público para EXP04. Para EXP05 use chave local de escrita. Não publique configuração com segredos; sem CA ou chave, o envio não ocorre. A amostragem nominal de 1 s é suspensa durante operações de rede bloqueantes.

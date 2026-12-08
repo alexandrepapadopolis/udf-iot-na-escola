@@ -31,3 +31,6 @@ Thumbs.db
 **/evidencias-privadas/
 # Arquivos de distribuicao locais
 *.zip
+
+# Kits publicos de experimentos servidos pelo GitHub Pages
+!docs/experimentos/exp*/exp*-arquivos.zip

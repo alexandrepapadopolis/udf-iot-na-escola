@@ -14,3 +14,9 @@
 | DEC10 | Divisor 2,2 kΩ/3,3 kΩ, 1% | 3,0 V nominais com ECHO de 5 V; substitui valores preliminares. |
 | DEC11 | EXP03 limiar 20 cm, pulso sonoro de 150 ms | Simplificação pedagógica e rodízio; validar buzzer real. |
 | DEC12 | EXP04 leitura pública HTTPS; EXP05 envio field1 | Evita dependência de entrada no gateway público; testar endpoint, CA, sincronização e chaves temporárias. |
+
+## E10 – Portal educacional
+- HTML/CSS estático, sem dependências externas; arquivos de distribuição copiados para `docs/`.
+- Área de estudantes e de instrutores; vídeo local; links relativos.
+- Nenhuma URL de projeto Wokwi salvo ou canal ThingSpeak é presumida. Publicação e validação experimental pendentes.
+- Manter documentos acadêmicos pessoais e credenciais fora da publicação.

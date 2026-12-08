@@ -7,6 +7,6 @@
 6. Para um repositório NOVO, sem remoto: execute `git add .`, `git diff --cached --stat`, revise `git diff --cached` e execute `git commit -m "Estrutura inicial do projeto IoT na Escola"`.
 7. Execute `gh repo create udf-iot-na-escola --private --source=. --remote=origin --push`. Se o nome já existir ou houver remoto, não force a operação: confira a URL e o histórico primeiro. Para um remoto correto já configurado, publique com `git push -u origin main` se a branch for main.
 8. Confira com `gh repo view --web` e `git status`.
-9. A publicação do portal será posterior (E10). No GitHub Free, Pages exige repositório público. Depois da revisão de privacidade, licença e uso da marca, configure Settings > Pages > Deploy from a branch > main > /docs > Save. Não torne público o histórico contendo segredos ou documentos privados.
+9. O portal E10 está preparado localmente; a publicação será posterior. Consulte PUBLICAR-PORTAL.md. No GitHub Free, Pages exige repositório público. Depois da revisão de privacidade, licença e uso da marca, configure Settings > Pages > Deploy from a branch > main > /docs > Save. Não torne público o histórico contendo segredos ou documentos privados.
 
 Referências: [GitHub CLI](https://cli.github.com/manual/gh_repo_create), [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).

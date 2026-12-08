@@ -1,0 +1,2 @@
+# E06 – Roteiro de apresentação (slides a produzir)
+1. IoT na Escola – objetivos; 2. Sensor de estacionamento; 3. O que é IoT; 4. ESP32; 5. Segurança e protoboard; 6. LED/resistor; 7. EXP01; 8. Eco; 9. Divisor de tensão; 10. EXP02; 11. Condição e buzzer; 12. EXP03; 13. Wi-Fi, IP, internet; 14. EXP04; 15. HTTPS; 16. Canal e field1; 17. EXP05; 18. Gráfico e confirmação; 19. O que aprendemos; 20. Perguntas. Integrar aos blocos já previstos (360 min); não é apresentação adicional. Status: roteiro, não arquivo de slides final.

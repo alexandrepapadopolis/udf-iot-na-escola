@@ -1,5 +1,5 @@
 # EXP02 – Medição de distância
-**Versão:** especificação v0.1, ainda não implementada/validada. **Tempo:** 40 min.
+**Versão:** implementação inicial v0.1, não compilada ou validada no alvo. **Tempo:** 40 min.
 
 ## Questão motivadora
 Como um sensor mede sem tocar no objeto?
@@ -41,4 +41,10 @@ Medir a cada 1 s conforme especificação comum; calcular duração/58,0 e impri
 Sem régua ou sensor, usar controle de distância do Wokwi. Investigar alvo inclinado, falta de GND e divisor; não eliminar proteção.
 
 ## Evidências
-Registrar resultado real, data, versão e ambiente. Códigos, diagram.json, esquemático, desenho de montagem e links Wokwi serão elaborados no E04; não há validação nesta versão.
+Registrar resultado real, data, versão e ambiente. Código, JSON e esquema de conexões disponíveis. Links Wokwi, execução, teste físico e resultados observados permanecem pendentes.
+
+
+## Como executar
+1. Abra https://wokwi.com/projects/new/esp32 e copie `sketch/sketch.ino` e `sketch/diagram.json`.
+2. Confira as conexões e execute. No hardware, monte com USB desligado e solicite conferência do instrutor.
+3. Registre os resultados no plano de testes, sem preencher resultados esperados como observados.
